@@ -18,8 +18,8 @@ github.com/charmbracelet/colorprofile v0.4.3 h1:QPa1IWkYI+AOB+fE+mg/5/4HRMZcaXex
 github.com/charmbracelet/colorprofile v0.4.3/go.mod h1:/zT4BhpD5aGFpqQQqw7a+VtHCzu+zrQtt1zhMt9mR4Q=
 github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834 h1:ZR7e0ro+SZZiIZD7msJyA+NjkCNNavuiPBLgerbOziE=
 github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834/go.mod h1:aKC/t2arECF6rNOnaKaVU6y4t4ZeHQzqfxedE/VkVhA=
-github.com/charmbracelet/log v1.0.0 h1:HVVVMmfOorfj3BA9i8X8UL69Hoz9lI0PYwXfJvOdRc4=
-github.com/charmbracelet/log v1.0.0/go.mod h1:uYgY3SmLpwJWxmlrPwXvzVYujxis1vAKRV/0VQB7yWA=
+github.com/charmbracelet/log v1.0.1 h1:fdfxea4whkHV9wnYPtoz0aSZN1ERhCD6xm5wfV0ooXI=
+github.com/charmbracelet/log v1.0.1/go.mod h1:BcOaZdbERGzx9ihFjPOg8XshbuOCR9Ln5+NfMMgjz8Y=
 github.com/charmbracelet/ultraviolet v0.0.0-20260205113103-524a6607adb8 h1:eyFRbAmexyt43hVfeyBofiGSEmJ7krjLOYt/9CF5NKA=
 github.com/charmbracelet/ultraviolet v0.0.0-20260205113103-524a6607adb8/go.mod h1:SQpCTRNBtzJkwku5ye4S3HEuthAlGy2n9VXZnWkEW98=
 github.com/charmbracelet/x/ansi v0.11.7 h1:kzv1kJvjg2S3r9KHo8hDdHFQLEqn4RBCb39dAYC84jI=
@@ -59,10 +59,6 @@ github.com/hexops/gotextdiff v1.0.3 h1:gitA9+qJrrTCsiCl7+kh75nPqQt1cx4ZkudSTLoUq
 github.com/hexops/gotextdiff v1.0.3/go.mod h1:pSWU5MAI3yDq+fZBTazCSJysOMbxWL1BSow5/V2vxeg=
 github.com/inconshreveable/mousetrap v1.1.0 h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8=
 github.com/inconshreveable/mousetrap v1.1.0/go.mod h1:vpF70FUmC8bwa3OWnCshd2FqLfsEA9PFc4w1p2J65bw=
-github.com/iwnuplynottyan/glamoured v0.0.0-20260712194843-9dbb975cfbe1 h1:N3uNxCGsZsx3TzEasshDEr/ASSXDuraqOgNZ195zoOw=
-github.com/iwnuplynottyan/glamoured v0.0.0-20260712194843-9dbb975cfbe1/go.mod h1:S5qw1e1FdkTBj6b8v055czWBW77ToznZ0zTf8RtY4aQ=
-github.com/iwnuplynottyan/glamoured v0.0.0-20260717103049-e95059b93bec h1:fwu9wBjioA51bc+HdZbWKHVCQNtH7naclk5MFkspCbY=
-github.com/iwnuplynottyan/glamoured v0.0.0-20260717103049-e95059b93bec/go.mod h1:S5qw1e1FdkTBj6b8v055czWBW77ToznZ0zTf8RtY4aQ=
 github.com/iwnuplynottyan/glamoured v0.0.0-20260719193130-e37922939119 h1:aiH0U2JXJnpwfSs0qcz9BSn5BWYAsvl/cNrloUHngv8=
 github.com/iwnuplynottyan/glamoured v0.0.0-20260719193130-e37922939119/go.mod h1:S5qw1e1FdkTBj6b8v055czWBW77ToznZ0zTf8RtY4aQ=
 github.com/lucasb-eyer/go-colorful v1.4.0 h1:UtrWVfLdarDgc44HcS7pYloGHJUjHV/4FwW4TvVgFr4=
